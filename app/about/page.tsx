@@ -48,6 +48,8 @@ export default function AboutPage() {
       </section> */}
       
       <ScrollToTop />
+      <Footer />
+
     </main>
   )
 }
