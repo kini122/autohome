@@ -46,7 +46,7 @@ export default function AboutPage() {
           ))}
         </div>
       </section> */}
-      <Footer />
+      
       <ScrollToTop />
     </main>
   )
