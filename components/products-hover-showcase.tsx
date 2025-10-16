@@ -12,7 +12,7 @@ const PRODUCTS = [
     id: "lighting",
     title: "Lighting Automation",
     imageUrl:
-      "https://images.unsplash.com/photo-1565217988-b1bc17b76f32?q=80&w=2487&auto=format&fit=crop",
+      "https://cdn.builder.io/api/v1/image/assets%2F1de51d5462a249b98efb37df803b082a%2Fecaa11ff52314a0192c9aad935ee951c",
   },
   {
     id: "security",
