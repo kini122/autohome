@@ -37,11 +37,9 @@ export default function Navbar() {
       <div className="mx-auto max-w-7xl px-6 md:px-8 py-4">
         <div className="flex items-center justify-between">
           <Link href="/" className="flex items-center gap-3 flex-shrink-0" aria-label="Go to home">
-            <div className="h-9 w-9 rounded-full bg-white/20 backdrop-blur-sm border border-white/30 flex items-center justify-center" aria-hidden="true">
-              <div className="h-5 w-5 bg-white rounded-sm" />
-            </div>
+            <img src="https://cdn.builder.io/api/v1/image/assets%2F1de51d5462a249b98efb37df803b082a%2Fb3c0bbad768a47aaba8990937321dcc9" alt="NexOraHomes logo" className="h-9 w-9" />
             <div className="flex flex-col">
-              <span className="text-base font-semibold text-white tracking-tight">NexOreHome</span>
+              <span className="text-base font-semibold text-white tracking-tight">NexOraHomes</span>
               <span className="text-xs font-light text-white/70">Smart Living</span>
             </div>
           </Link>

@@ -110,7 +110,7 @@ export default function Footer() {
             {/* Company info */}
             <div className="lg:col-span-1">
               <h4 className="text-lg font-bold text-[#556B2F] dark:text-[#FAF7F0]">
-                NexOreHome
+                NexOraHomes
               </h4>
               <p className="mt-3 text-sm text-[#556B2F] text-opacity-75 dark:text-[#F5F1E8]">
                 Sustainable Living, Thoughtfully Designed
@@ -177,7 +177,7 @@ export default function Footer() {
                 Get In Touch
               </h5>
               <ul className="mt-4 grid gap-3 text-sm text-[#556B2F] text-opacity-70 dark:text-[#F5F1E8]">
-                <li>Email: hello@nexorehome.com</li>
+                <li>Email: hello@nexorahomes.com</li>
                 <li>Phone: +1 (555) 123-4567</li>
                 <li>Address: San Francisco, CA</li>
               </ul>
@@ -190,7 +190,7 @@ export default function Footer() {
           {/* Footer bottom */}
           <div className="flex flex-col gap-4 sm:flex-row sm:items-center sm:justify-between">
             <div className="flex items-center gap-2 text-sm text-[#556B2F] text-opacity-70 dark:text-[#F5F1E8]">
-              <span>© {new Date().getFullYear()} NexOreHome. All rights reserved.</span>
+              <span>© {new Date().getFullYear()} NexOraHomes. All rights reserved.</span>
               <span className="flex items-center gap-1">
                 Made with <Heart className="w-4 h-4 fill-[#6B8E23] text-[#6B8E23]" /> for sustainable living
               </span>

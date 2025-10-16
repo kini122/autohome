@@ -10,7 +10,7 @@ import Footer from "@/components/footer"
 import ScrollToTop from "@/components/scroll-to-top"
 
 export const metadata = {
-  title: "About — NexOreHome",
+  title: "About — NexOraHomes",
   description: "Pioneering smart living since 2015 with elegant, integrated automation solutions.",
 }
 
