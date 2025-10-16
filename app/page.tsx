@@ -28,6 +28,9 @@ export default function HomePage() {
       <section aria-label="Product Showcase">
         <ProductShowcaseGrid />
       </section>
+      <section aria-label="Products Hover Showcase">
+        <ProductsHoverShowcase />
+      </section>
       <section aria-label="Integration Partners">
         <PartnersLogos />
       </section>
