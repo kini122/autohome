@@ -1,0 +1,189 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+:root {
+  --background: #faf7f0;
+  --foreground: #202224;
+  --card: #ffffff;
+  --card-foreground: #202224;
+  --popover: #ffffff;
+  --popover-foreground: #202224;
+
+  /* Olive as brand primary */
+  --primary: #556b2f;
+  --primary-foreground: #faf7f0;
+
+  /* Muted/secondary cream */
+  --secondary: #f5f1e8;
+  --secondary-foreground: #202224;
+  --muted: #f5f1e8;
+  --muted-foreground: color-mix(in oklch, var(--foreground), white 30%);
+
+  /* Accent: lighter olive */
+  --accent: #6b8e23;
+  --accent-foreground: #faf7f0;
+
+  --destructive: #b91c1c;
+  --destructive-foreground: #fff;
+
+  --border: #e8e5da;
+  --input: #e8e5da;
+  --ring: #808000;
+
+  --chart-1: #556b2f;
+  --chart-2: #6b8e23;
+  --chart-3: #808000;
+  --chart-4: #a1a38b;
+  --chart-5: #d9d6c8;
+
+  --radius: 0.75rem;
+
+  --sidebar: var(--background);
+  --sidebar-foreground: var(--foreground);
+  --sidebar-primary: var(--primary);
+  --sidebar-primary-foreground: var(--primary-foreground);
+  --sidebar-accent: var(--secondary);
+  --sidebar-accent-foreground: var(--secondary-foreground);
+  --sidebar-border: var(--border);
+  --sidebar-ring: var(--ring);
+
+  /* Semantic color tokens for the products page palette */
+  --color-nex-dark: #1a1a1a;
+  --color-nex-cream: #faf7f0;
+  --color-nex-olive: #6b8e23;
+
+  /* add semantic tokens for About page palette and border alpha */
+  --color-cream: var(--color-nex-cream);
+  --color-dark: var(--color-nex-dark);
+  --color-olive: var(--color-nex-olive);
+  --color-dark-olive: #556b2f;
+  --color-border-cream-alpha: rgba(250, 247, 240, 0.1);
+
+  /* Semantic aliases used by new gallery components */
+  --color-bg-dark: var(--color-nex-dark);
+  --color-cream-2: #f5f1e8;
+  --color-card-dark: #252525;
+  --color-text-gray: #b8b8b8;
+}
+
+/* Optional dark mode if toggled via .dark */
+.dark {
+  --background: #111312;
+  --foreground: #f8faf8;
+  --card: #151716;
+  --card-foreground: #f8faf8;
+  --popover: #151716;
+  --popover-foreground: #f8faf8;
+
+  --primary: #9bc167; /* softened olive */
+  --primary-foreground: #111312;
+
+  --secondary: #1b1e1c;
+  --secondary-foreground: #f8faf8;
+
+  --muted: #1b1e1c;
+  --muted-foreground: #c8cdc6;
+
+  --accent: #7ba044;
+  --accent-foreground: #111312;
+
+  --destructive: #ef4444;
+  --destructive-foreground: #111312;
+
+  --border: #232725;
+  --input: #232725;
+  --ring: #9bc167;
+
+  --chart-1: #9bc167;
+  --chart-2: #7ba044;
+  --chart-3: #c8cdc6;
+  --chart-4: #556b2f;
+  --chart-5: #6b8e23;
+
+  --sidebar: #151716;
+  --sidebar-foreground: #f8faf8;
+  --sidebar-primary: #9bc167;
+  --sidebar-primary-foreground: #111312;
+  --sidebar-accent: #1b1e1c;
+  --sidebar-accent-foreground: #f8faf8;
+  --sidebar-border: #232725;
+  --sidebar-ring: #9bc167;
+
+  /* Semantic color tokens for the products page palette in dark mode */
+  --color-nex-dark: #1a1a1a;
+  --color-nex-cream: #faf7f0;
+  --color-nex-olive: #6b8e23;
+}
+
+@theme inline {
+  --font-sans: "Geist", "Geist Fallback";
+  --font-mono: "Geist Mono", "Geist Mono Fallback";
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* Utility classes to reference the new tokens */
+.bg-nex-dark {
+  background-color: var(--color-nex-dark);
+}
+.text-nex-cream {
+  color: var(--color-nex-cream);
+}
+.text-nex-olive {
+  color: var(--color-nex-olive);
+}
+.border-nex-olive {
+  border-color: var(--color-nex-olive);
+}
+.bg-nex-olive {
+  background-color: var(--color-nex-olive);
+}
