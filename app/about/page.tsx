@@ -29,7 +29,7 @@ export default function AboutPage() {
           <VisionMission />
         </div>
         <Breadcrumbs />
-        <Footer />
+        
       </div>
       {/* <About /> */}
       {/* <section className="mx-auto max-w-7xl px-4 pb-20">
