@@ -9,7 +9,7 @@ const _geist = Geist({ subsets: ["latin"] })
 const _geistMono = Geist_Mono({ subsets: ["latin"] })
 
 export const metadata: Metadata = {
-  title: "NexOreHome — Premium Home Automation",
+  title: "NexOraHomes — Premium Home Automation",
   description: "Premium home automation solutions in a cream and olive aesthetic. Built with Next.js.",
   generator: "v0.app",
 }

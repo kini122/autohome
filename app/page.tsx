@@ -2,6 +2,7 @@ import Navbar from "@/components/navbar"
 import HomeHero from "@/components/home-hero"
 import SecondaryHero from "@/components/secondary-hero"
 import ProductShowcaseGrid from "@/components/product-showcase-grid"
+import ProductsHoverShowcase from "@/components/products-hover-showcase"
 import PartnersLogos from "@/components/partners-logos"
 import WhyNexOreHome from "@/components/why-nexorehome"
 import InteractiveTour from "@/components/interactive-tour"
@@ -10,7 +11,7 @@ import Footer from "@/components/footer"
 import ScrollToTop from "@/components/scroll-to-top"
 
 export const metadata = {
-  title: "NexOreHome — Premium Home Automation",
+  title: "NexOraHomes — Premium Home Automation",
   description: "Experience intelligent home automation with a refined cream and olive aesthetic.",
 }
 
@@ -27,10 +28,13 @@ export default function HomePage() {
       <section aria-label="Product Showcase">
         <ProductShowcaseGrid />
       </section>
+      <section aria-label="Products Hover Showcase">
+        <ProductsHoverShowcase />
+      </section>
       <section aria-label="Integration Partners">
         <PartnersLogos />
       </section>
-      <section aria-label="Why NexOreHome">
+      <section aria-label="Why NexOraHomes">
         <WhyNexOreHome />
       </section>
       <section aria-label="Interactive Smart Home Tour">
