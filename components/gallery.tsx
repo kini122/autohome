@@ -217,12 +217,11 @@ export default function Gallery() {
               aria-label={`${it.caption} — ${it.location}. Features: ${it.features}. Click to open lightbox.`}
             >
               <div className="relative aspect-[4/3]">
-                <Image
+                <img
                   src={it.src || "/placeholder.svg"}
                   alt={it.alt}
-                  fill
-                  className="object-cover transition-transform group-hover:scale-[1.03]"
-                  sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
+                  className="object-cover w-full h-full block transition-transform group-hover:scale-[1.03]"
+                  loading="lazy"
                 />
               </div>
               <div className="p-3">
