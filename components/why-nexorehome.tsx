@@ -1,9 +1,11 @@
 "use client"
 
+"use client"
+
 import { motion } from "framer-motion"
 import Image from "next/image"
-import { Award, Wifi, Gem, Sparkles, Headset, ArrowRight } from "lucide-react"
-import { useEffect, useState } from "react"
+import { Award, Wifi, Gem, Sparkles, Headset, ArrowRight, ChevronLeft, ChevronRight } from "lucide-react"
+import { useEffect, useState, useRef } from "react"
 
 const features = [
   {
@@ -51,12 +53,29 @@ function RightColumnSlideshow() {
 
   const [index, setIndex] = useState(0)
   const [paused, setPaused] = useState(false)
+  const manualRef = useRef<number | null>(null)
 
   useEffect(() => {
     if (paused) return
-    const id = window.setInterval(() => setIndex((i) => (i + 1) % slides.length), 6000)
+
+    const id = window.setInterval(() => setIndex((i) => (i + 1) % slides.length), 3000)
     return () => window.clearInterval(id)
   }, [paused, slides.length])
+
+  const goPrev = () => {
+    setIndex((i) => (i - 1 + slides.length) % slides.length)
+    // briefly pause autoplay after manual navigation
+    if (manualRef.current) window.clearTimeout(manualRef.current)
+    setPaused(true)
+    manualRef.current = window.setTimeout(() => setPaused(false), 3000)
+  }
+
+  const goNext = () => {
+    setIndex((i) => (i + 1) % slides.length)
+    if (manualRef.current) window.clearTimeout(manualRef.current)
+    setPaused(true)
+    manualRef.current = window.setTimeout(() => setPaused(false), 3000)
+  }
 
   return (
     <div
@@ -68,8 +87,8 @@ function RightColumnSlideshow() {
       {slides.map((s, i) => (
         <figure
           key={s.caption}
-          className={`absolute inset-0 transition-opacity duration-700 ease-in-out ${
-            i === index ? "opacity-100" : "opacity-0"
+          className={`absolute inset-0 transition-opacity duration-500 ease-in-out ${
+            i === index ? "opacity-100 z-10" : "opacity-0 z-0"
           }`}
           role={i === index ? "group" : undefined}
           aria-roledescription="slide"
@@ -90,6 +109,36 @@ function RightColumnSlideshow() {
           </figcaption>
         </figure>
       ))}
+
+      {/* Arrows */}
+      <button
+        onClick={goPrev}
+        className="absolute left-4 top-1/2 -translate-y-1/2 h-12 w-12 rounded-full flex items-center justify-center bg-[var(--color-nex-olive)] text-[var(--color-nex-cream)] shadow-md"
+        aria-label="Previous slide"
+      >
+        <ChevronLeft />
+      </button>
+
+      <button
+        onClick={goNext}
+        className="absolute right-4 top-1/2 -translate-y-1/2 h-12 w-12 rounded-full flex items-center justify-center bg-[var(--color-nex-olive)] text-[var(--color-nex-cream)] shadow-md"
+        aria-label="Next slide"
+      >
+        <ChevronRight />
+      </button>
+
+      {/* Dots */}
+      <div className="absolute bottom-3 left-1/2 -translate-x-1/2 flex gap-2">
+        {slides.map((_, i) => (
+          <button
+            key={i}
+            onClick={() => setIndex(i)}
+            className={`h-2 w-2 rounded-full ${i === index ? "bg-[var(--color-nex-olive)]" : "bg-white/50"}`}
+            aria-label={`Go to slide ${i + 1}`}
+          />
+        ))}
+      </div>
+
       <div className="sr-only" aria-live="polite">
         Slide {index + 1} of {slides.length}
       </div>
