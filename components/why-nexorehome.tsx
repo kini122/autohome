@@ -160,7 +160,7 @@ export default function WhyNexOreHome() {
                 </button>
               </div>
 
-              <div className="absolute left-1/2 bottom-4 z-10 flex -translate-x-1/2 items-center gap-2">
+              <div className="absolute right-6 bottom-6 z-10 flex items-center gap-2">
                 {slides.map((_, idx) => (
                   <button
                     key={idx}
