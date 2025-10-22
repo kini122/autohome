@@ -88,6 +88,30 @@ const items: Item[] = [
     location: "Santa Barbara, CA",
     features: "Locks, Path Lighting",
   },
+  {
+    src: "/images/gallery/10.jpg",
+    alt: "Cozy bedroom with ambient smart lighting",
+    category: "Residential",
+    caption: "Serene Bedroom Scenes",
+    location: "Austin, TX",
+    features: "Night modes, Presets",
+  },
+  {
+    src: "/images/gallery/11.jpg",
+    alt: "Warm kitchen with smart appliances",
+    category: "Residential",
+    caption: "Smart Kitchen",
+    location: "San Francisco, CA",
+    features: "Appliance automation, Scenes",
+  },
+  {
+    src: "/images/gallery/12.jpg",
+    alt: "Outdoor patio lit with warm landscape lighting",
+    category: "Villas",
+    caption: "Outdoor Living",
+    location: "Palm Springs, CA",
+    features: "Landscape lighting, Irrigation",
+  },
 ]
 
 const filters = ["All", "Residential", "Commercial", "Villas"] as const
