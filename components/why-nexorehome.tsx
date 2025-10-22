@@ -74,44 +74,8 @@ export default function WhyNexOreHome() {
           </ul>
         </div>
 
-        {/* Right Stacked Images */}
-        <div className="grid gap-4">
-          {[
-            {
-              src: "/images/home/villa-exterior.jpg",
-              caption: "Luxury Villa Automation - Complete smart home integration",
-            },
-            {
-              src: "/images/home/pool-scene.jpg",
-              caption: "Outdoor Entertainment - Smart lighting and audio systems",
-            },
-            {
-              src: "/images/home/house-exterior-night.jpg",
-              caption: "Whole Home Integration - Unified control ecosystem",
-            },
-          ].map((i, idx) => (
-            <motion.figure
-              key={i.caption}
-              initial={{ opacity: 0, y: 12 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true, margin: "-100px" }}
-              transition={{ duration: 0.45, delay: idx * 0.08 }}
-              className="relative overflow-hidden rounded-md"
-            >
-              <Image
-                src={i.src || "/placeholder.svg"}
-                alt={i.caption}
-                width={1400}
-                height={900}
-                className="h-auto w-full object-cover"
-                loading="lazy"
-              />
-              <figcaption className="absolute inset-x-0 bottom-0 bg-black/45 p-3 text-sm text-white">
-                {i.caption}
-              </figcaption>
-            </motion.figure>
-          ))}
-        </div>
+        {/* Right: Auto Slideshow covering full right column */}
+        <RightColumnSlideshow />
       </div>
     </section>
   )
