@@ -73,7 +73,7 @@ export default function WhyNexOreHome() {
       <section className="bg-[#1a1a1a] py-16 md:py-24">
         <div className="mx-auto grid max-w-[1400px] grid-cols-1 gap-12 px-6 md:grid-cols-2 md:px-10 md:items-stretch md:min-h-[480px]">
           {/* Left Feature List */}
-          <div>
+          <div className="flex flex-col">
             <h3 className="text-3xl font-bold text-[var(--color-nex-cream)] md:text-[36px]">WHY NEXOREHOME?</h3>
             <p className="mt-3 max-w-prose text-[15px] text-[#B8B8B8]">
               NexOreHome transforms your living space into a sanctuary of luxury and innovation. Here&apos;s why
