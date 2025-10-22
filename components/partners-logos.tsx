@@ -40,7 +40,7 @@ export default function PartnersLogos() {
               aria-label={`${name} logo`}
             >
               <Image
-                src={`/.jpg?height=60&width=120&query=${encodeURIComponent(name + " logo")}`}
+                src="/placeholder-logo.svg"
                 alt={`${name} logo`}
                 width={120}
                 height={60}

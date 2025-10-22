@@ -1,5 +1,6 @@
 "use client"
 
+"use client"
 import { useMemo, useState } from "react"
 import GalleryHero from "./gallery-hero"
 import StatsBanner from "./stats-banner"

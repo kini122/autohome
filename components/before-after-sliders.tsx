@@ -1,5 +1,6 @@
 "use client"
 
+"use client"
 import { useState } from "react"
 
 function BeforeAfter({ before, after, caption }: { before: string; after: string; caption: string }) {

@@ -1,5 +1,6 @@
 "use client"
 
+"use client"
 import { X, ChevronLeft, ChevronRight } from "lucide-react"
 import { useEffect } from "react"
 

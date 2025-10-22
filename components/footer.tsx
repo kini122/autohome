@@ -1,5 +1,6 @@
 'use client'
 
+"use client"
 import { useState, useEffect } from 'react'
 import { Heart, ChevronUp, Mail } from 'lucide-react'
 import { Button } from '@/components/ui/button'
