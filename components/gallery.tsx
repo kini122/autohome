@@ -258,12 +258,11 @@ export default function Gallery() {
                 <X className="h-5 w-5" />
               </button>
               <div className="relative aspect-[16/10] w-full">
-                <Image
+                <img
                   src={active.src || "/placeholder.svg"}
                   alt={active.alt}
-                  fill
-                  className="rounded-t-lg object-cover"
-                  sizes="100vw"
+                  className="rounded-t-lg object-cover w-full h-full block"
+                  loading="eager"
                 />
               </div>
               <div className="p-4">
