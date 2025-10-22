@@ -39,6 +39,11 @@ const rightFeatures = [
     desc: "Track energy consumption and optimize efficiency with detailed analytics and AI recommendations",
     icon: LineChart,
   },
+  {
+    title: "Priority Security",
+    desc: "Enterprise-grade security features include per-device auth, end-to-end encryption, and secure remote access",
+    icon: ShieldCheck,
+  },
 ]
 
 export default function OneAppControl() {
