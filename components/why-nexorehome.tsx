@@ -110,28 +110,28 @@ export default function WhyNexOreHome() {
             </ul>
           </div>
 
-          {/* Right: horizontal carousel */}
-          <div className="flex items-center">
-            <div className="relative w-full">
-              <div className="embla overflow-hidden" ref={emblaRef}>
-                <div className="flex gap-3">
+          {/* Right: horizontal carousel (full right half) */}
+          <div className="h-full w-full">
+            <div className="relative h-full w-full">
+              <div className="embla h-full overflow-hidden" ref={emblaRef}>
+                <div className="flex h-full">
                   {slides.map((s, idx) => (
-                    <div key={s.caption} className="embla__slide min-w-[320px] flex-shrink-0 rounded-md overflow-hidden">
+                    <div key={s.caption} className="embla__slide min-w-full flex-shrink-0 h-full rounded-md overflow-hidden">
                       <motion.figure
                         initial={{ opacity: 0, y: 8 }}
                         whileInView={{ opacity: 1, y: 0 }}
                         viewport={{ once: true }}
                         transition={{ duration: 0.45, delay: idx * 0.06 }}
-                        className="relative h-[220px] w-full"
+                        className="relative h-full w-full"
                       >
                         <Image
                           src={s.src || "/placeholder.svg"}
                           alt={s.caption}
                           fill
                           className="object-cover"
-                          sizes="(max-width: 768px) 80vw, 320px"
+                          sizes="(max-width: 768px) 80vw, 640px"
                         />
-                        <figcaption className="absolute inset-x-0 bottom-0 bg-black/45 p-2 text-sm text-white">
+                        <figcaption className="absolute inset-x-0 bottom-0 bg-black/45 p-3 text-sm text-white">
                           {s.caption}
                         </figcaption>
                       </motion.figure>
@@ -140,7 +140,7 @@ export default function WhyNexOreHome() {
                 </div>
               </div>
 
-              <div className="absolute right-2 top-1/2 flex -translate-y-1/2 flex-col gap-2">
+              <div className="absolute right-3 top-1/2 flex -translate-y-1/2 flex-col gap-2 z-10">
                 <button
                   onClick={scrollPrev}
                   aria-label="Previous"
@@ -157,7 +157,7 @@ export default function WhyNexOreHome() {
                 </button>
               </div>
 
-              <div className="mt-3 flex items-center gap-2">
+              <div className="absolute left-1/2 bottom-4 z-10 flex -translate-x-1/2 items-center gap-2">
                 {slides.map((_, idx) => (
                   <button
                     key={idx}
