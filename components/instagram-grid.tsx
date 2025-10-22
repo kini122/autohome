@@ -1,9 +1,17 @@
 "use client"
 
 export default function InstagramGrid() {
-  const posts = Array.from({ length: 9 }).map((_, i) => ({
-    src: `/placeholder.svg?height=600&width=600&query=instagram%20post%20${i + 1}`,
-  }))
+  const posts = [
+    { src: "/images/gallery/1.jpg", alt: "Warm living room at sunset" },
+    { src: "/images/gallery/2.jpg", alt: "Cozy kitchen with warm lighting" },
+    { src: "/images/gallery/3.jpg", alt: "Ambient hallway lights" },
+    { src: "/images/gallery/4.jpg", alt: "Soft-lit bedroom scene" },
+    { src: "/images/gallery/5.jpg", alt: "Golden hour dining area" },
+    { src: "/images/gallery/6.jpg", alt: "Warm-toned modern lounge" },
+    { src: "/images/gallery/7.jpg", alt: "Evening patio ambience" },
+    { src: "/images/gallery/8.jpg", alt: "Warm-lit office workspace" },
+    { src: "/images/gallery/9.jpg", alt: "Cozy reading nook lighting" },
+  ]
   return (
     <section style={{ backgroundColor: "var(--color-bg-dark)" }} className="py-16">
       <div className="container mx-auto px-6 max-w-[1600px]">
