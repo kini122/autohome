@@ -196,8 +196,8 @@ export default function WhyNexOreHome() {
                       We assess your home, lifestyle, and goals to create a tailored automation plan.
                     </p>
                     <div className="grid grid-cols-2 gap-4">
-                      <img src="https://cdn.builder.io/api/v1/image/assets%2F587546ad8c244b4d84afa236ebe7a32d%2F1a871e30e16048b688b775174ccf675b" alt="site survey" loading="lazy" className="rounded-lg object-cover h-28 w-full" />
-                      <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=1200&q=60&auto=format&fit=crop" alt="consultation" loading="lazy" className="rounded-lg object-cover h-28 w-full" />
+                      <img src="https://cdn.builder.io/api/v1/image/assets%2F587546ad8c244b4d84afa236ebe7a32d%2F1a871e30e16048b688b775174ccf675b" alt="site survey" loading="lazy" className="rounded-lg object-cover h-[156px] w-full" />
+                      <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=1200&q=60&auto=format&fit=crop" alt="consultation" loading="lazy" className="rounded-lg object-cover h-[156px] w-full" />
                     </div>
                   </div>
                 ),
@@ -210,8 +210,8 @@ export default function WhyNexOreHome() {
                       Detailed system design, equipment selection, and integration planning for aesthetics and reliability.
                     </p>
                     <div className="grid grid-cols-2 gap-4">
-                      <img src="https://cdn.builder.io/api/v1/image/assets%2F587546ad8c244b4d84afa236ebe7a32d%2Ffc2deabe8aef434b9e7b8c1ef16921f0" alt="design" loading="lazy" className="rounded-lg object-cover h-28 w-full" />
-                      <img src="https://cdn.builder.io/api/v1/image/assets%2F587546ad8c244b4d84afa236ebe7a32d%2Fbc1ba1c233b44d9f943044f06d5abb4a" alt="spec" loading="lazy" className="rounded-lg object-cover h-28 w-full" />
+                      <img src="https://cdn.builder.io/api/v1/image/assets%2F587546ad8c244b4d84afa236ebe7a32d%2Ffc2deabe8aef434b9e7b8c1ef16921f0" alt="design" loading="lazy" className="rounded-lg object-cover h-[156px] w-full" />
+                      <img src="https://cdn.builder.io/api/v1/image/assets%2F587546ad8c244b4d84afa236ebe7a32d%2Fbc1ba1c233b44d9f943044f06d5abb4a" alt="spec" loading="lazy" className="rounded-lg object-cover h-[156px] w-full" />
                     </div>
                   </div>
                 ),
@@ -224,8 +224,8 @@ export default function WhyNexOreHome() {
                       Certified technicians install hardware with minimal disruption and attention to finish details.
                     </p>
                     <div className="grid grid-cols-2 gap-4">
-                      <img src="https://images.unsplash.com/photo-1542744173-8e7e53415bb0?w=1200&q=60&auto=format&fit=crop" alt="installation" className="rounded-lg object-cover h-28 w-full" />
-                      <img src="https://images.unsplash.com/photo-1518779578993-ec3579fee39f?w=1200&q=60&auto=format&fit=crop" alt="technician" className="rounded-lg object-cover h-28 w-full" />
+                      <img src="https://images.unsplash.com/photo-1542744173-8e7e53415bb0?w=1200&q=60&auto=format&fit=crop" alt="installation" className="rounded-lg object-cover h-[156px] w-full" />
+                      <img src="https://images.unsplash.com/photo-1518779578993-ec3579fee39f?w=1200&q=60&auto=format&fit=crop" alt="technician" className="rounded-lg object-cover h-[156px] w-full" />
                     </div>
                   </div>
                 ),
@@ -238,8 +238,8 @@ export default function WhyNexOreHome() {
                       Systems are integrated, calibrated, and tested across devices to ensure flawless operation.
                     </p>
                     <div className="grid grid-cols-2 gap-4">
-                      <img src="https://images.unsplash.com/photo-1537498425277-c283d32ef9db?w=1200&q=60&auto=format&fit=crop" alt="integration" className="rounded-lg object-cover h-28 w-full" />
-                      <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=1200&q=60&auto=format&fit=crop" alt="testing" className="rounded-lg object-cover h-28 w-full" />
+                      <img src="https://images.unsplash.com/photo-1537498425277-c283d32ef9db?w=1200&q=60&auto=format&fit=crop" alt="integration" className="rounded-lg object-cover h-[156px] w-full" />
+                      <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=1200&q=60&auto=format&fit=crop" alt="testing" className="rounded-lg object-cover h-[156px] w-full" />
                     </div>
                   </div>
                 ),
@@ -252,8 +252,8 @@ export default function WhyNexOreHome() {
                       We train homeowners and provide ongoing support and maintenance plans.
                     </p>
                     <div className="grid grid-cols-2 gap-4">
-                      <img src="https://cdn.builder.io/api/v1/image/assets%2F587546ad8c244b4d84afa236ebe7a32d%2Fbb2a754728f244cf829f938cf68c28f2" alt="handover" loading="lazy" className="rounded-lg object-cover h-28 w-full" />
-                      <img src="https://images.unsplash.com/photo-1542744173-8e7e53415bb0?w=1200&q=60&auto=format&fit=crop" alt="support" className="rounded-lg object-cover h-28 w-full" />
+                      <img src="https://cdn.builder.io/api/v1/image/assets%2F587546ad8c244b4d84afa236ebe7a32d%2Fbb2a754728f244cf829f938cf68c28f2" alt="handover" loading="lazy" className="rounded-lg object-cover h-[156px] w-full" />
+                      <img src="https://images.unsplash.com/photo-1542744173-8e7e53415bb0?w=1200&q=60&auto=format&fit=crop" alt="support" className="rounded-lg object-cover h-[156px] w-full" />
                     </div>
                   </div>
                 ),
