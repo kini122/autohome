@@ -28,7 +28,7 @@ export default function InstagramGrid() {
             <div key={idx} className="relative group">
               <img
                 src={p.src || "/placeholder.svg"}
-                alt="Instagram post"
+                alt={p.alt || "Instagram post"}
                 className="w-full aspect-square object-cover"
                 loading="lazy"
               />
