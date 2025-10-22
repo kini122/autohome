@@ -85,8 +85,7 @@ function RightColumnSlideshow() {
               priority={i === 0}
             />
           </div>
-          <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-black/20" aria-hidden="true" />
-          <figcaption className="absolute inset-x-0 bottom-0 p-3 text-sm text-[var(--color-nex-cream)] bg-black/35 backdrop-blur">
+          <figcaption className="absolute inset-x-0 bottom-0 bg-black/45 p-3 text-sm text-white">
             {s.caption}
           </figcaption>
         </figure>
