@@ -71,7 +71,7 @@ export default function WhyNexOreHome() {
   return (
     <>
       <section className="bg-[#1a1a1a] py-16 md:py-24">
-        <div className="mx-auto grid max-w-[1400px] grid-cols-1 gap-12 px-6 md:grid-cols-2 md:px-10">
+        <div className="mx-auto grid max-w-[1400px] grid-cols-1 gap-12 px-6 md:grid-cols-2 md:px-10 md:items-stretch">
           {/* Left Feature List */}
           <div>
             <h3 className="text-3xl font-bold text-[var(--color-nex-cream)] md:text-[36px]">WHY NEXOREHOME?</h3>
