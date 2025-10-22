@@ -26,7 +26,7 @@ export default function HomeHero() {
           viewport={{ once: true, margin: "-100px" }}
           transition={{ duration: 0.6, ease: "easeOut" }}
         >
-          <h1 className="text-pretty text-[40px] font-bold leading-tight text-[var(--color-nex-cream)] md:text-[56px]">
+          <h1 className="text-pretty text-[40px] font-bold leading-tight text-[var(--color-nex-cream)] md:text-[56px] md:leading-[70px]">
             Elevate Your Lifestyle with Intelligent Home Automation
           </h1>
         </motion.div>
