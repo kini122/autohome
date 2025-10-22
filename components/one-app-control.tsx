@@ -2,7 +2,7 @@
 
 import { motion } from "framer-motion"
 import Image from "next/image"
-import { Mic, Globe, LineChart } from "lucide-react"
+import { Mic, Globe, LineChart, ShieldCheck } from "lucide-react"
 
 const leftFeatures = [
   {
@@ -16,6 +16,10 @@ const leftFeatures = [
   {
     title: "Smart Automation",
     desc: "Create custom scenes and schedules that automatically adjust your home to match your lifestyle",
+  },
+  {
+    title: "Secure & Private",
+    desc: "Advanced encryption and local-first control ensure your home data stays private and under your ownership",
   },
 ]
 
@@ -34,6 +38,11 @@ const rightFeatures = [
     title: "Energy Insights",
     desc: "Track energy consumption and optimize efficiency with detailed analytics and AI recommendations",
     icon: LineChart,
+  },
+  {
+    title: "Priority Security",
+    desc: "Enterprise-grade security features include per-device auth, end-to-end encryption, and secure remote access",
+    icon: ShieldCheck,
   },
 ]
 

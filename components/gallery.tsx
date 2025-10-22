@@ -88,6 +88,78 @@ const items: Item[] = [
     location: "Santa Barbara, CA",
     features: "Locks, Path Lighting",
   },
+  {
+    src: "/images/gallery/10.jpg",
+    alt: "Cozy bedroom with ambient smart lighting",
+    category: "Residential",
+    caption: "Serene Bedroom Scenes",
+    location: "Austin, TX",
+    features: "Night modes, Presets",
+  },
+  {
+    src: "/images/gallery/11.jpg",
+    alt: "Warm kitchen with smart appliances",
+    category: "Residential",
+    caption: "Smart Kitchen",
+    location: "San Francisco, CA",
+    features: "Appliance automation, Scenes",
+  },
+  {
+    src: "/images/gallery/12.jpg",
+    alt: "Outdoor patio lit with warm landscape lighting",
+    category: "Villas",
+    caption: "Outdoor Living",
+    location: "Palm Springs, CA",
+    features: "Landscape lighting, Irrigation",
+  },
+  {
+    src: "/images/gallery/featured-1.jpg",
+    alt: "Project 13 - Palm Gardens luxury villa",
+    category: "Residential",
+    caption: "Project 13 — Curated",
+    location: "Palm Gardens",
+    features: "Whole home automation, Lighting",
+  },
+  {
+    src: "/images/gallery/featured-2.jpg",
+    alt: "Project 14 - Downtown penthouse",
+    category: "Commercial",
+    caption: "Project 14 — Curated",
+    location: "Downtown",
+    features: "Smart kitchen, Entertainment",
+  },
+  {
+    src: "/images/gallery/12.jpg",
+    alt: "Project 15 - Urban Core outdoor spaces",
+    category: "Outdoor Spaces",
+    caption: "Project 15 — Curated",
+    location: "Urban Core",
+    features: "Outdoor automation, Irrigation",
+  },
+  {
+    src: "https://cdn.builder.io/api/v1/image/assets%2F587546ad8c244b4d84afa236ebe7a32d%2F1a871e30e16048b688b775174ccf675b",
+    alt: "Project 16 - Palm Gardens residential",
+    category: "Residential",
+    caption: "Project 16 — Curated",
+    location: "Palm Gardens",
+    features: "Scenes, Climate",
+  },
+  {
+    src: "https://cdn.builder.io/api/v1/image/assets%2F587546ad8c244b4d84afa236ebe7a32d%2Ffc2deabe8aef434b9e7b8c1ef16921f0",
+    alt: "Project 17 - Downtown commercial space",
+    category: "Commercial",
+    caption: "Project 17 — Curated",
+    location: "Downtown",
+    features: "Access control, Automation",
+  },
+  {
+    src: "https://cdn.builder.io/api/v1/image/assets%2F587546ad8c244b4d84afa236ebe7a32d%2Fbb2a754728f244cf829f938cf68c28f2",
+    alt: "Project 18 - Urban Core outdoor",
+    category: "Outdoor Spaces",
+    caption: "Project 18 — Curated",
+    location: "Urban Core",
+    features: "Security, Lighting",
+  },
 ]
 
 const filters = ["All", "Residential", "Commercial", "Villas"] as const
@@ -145,12 +217,11 @@ export default function Gallery() {
               aria-label={`${it.caption} — ${it.location}. Features: ${it.features}. Click to open lightbox.`}
             >
               <div className="relative aspect-[4/3]">
-                <Image
+                <img
                   src={it.src || "/placeholder.svg"}
                   alt={it.alt}
-                  fill
-                  className="object-cover transition-transform group-hover:scale-[1.03]"
-                  sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
+                  className="object-cover w-full h-full block transition-transform group-hover:scale-[1.03]"
+                  loading="lazy"
                 />
               </div>
               <div className="p-3">
@@ -187,12 +258,11 @@ export default function Gallery() {
                 <X className="h-5 w-5" />
               </button>
               <div className="relative aspect-[16/10] w-full">
-                <Image
+                <img
                   src={active.src || "/placeholder.svg"}
                   alt={active.alt}
-                  fill
-                  className="rounded-t-lg object-cover"
-                  sizes="100vw"
+                  className="rounded-t-lg object-cover w-full h-full block"
+                  loading="eager"
                 />
               </div>
               <div className="p-4">

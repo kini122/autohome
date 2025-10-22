@@ -26,14 +26,14 @@ export default function HomeHero() {
           viewport={{ once: true, margin: "-100px" }}
           transition={{ duration: 0.6, ease: "easeOut" }}
         >
-          <h1 className="text-pretty text-[40px] font-bold leading-tight text-[var(--color-nex-cream)] md:text-[56px]">
+          <h1 className="text-pretty text-[40px] font-bold leading-tight text-[var(--color-nex-cream)] md:text-[56px] md:leading-[70px]">
             Elevate Your Lifestyle with Intelligent Home Automation
           </h1>
         </motion.div>
 
         {/* Right 2x2 thumbnails on bottom-right */}
         <motion.div
-          className="absolute bottom-8 right-6 w-[280px] rounded-lg bg-black/35 p-3 backdrop-blur md:right-10 md:w-[300px]"
+          className="hero-thumbs-panel absolute bottom-8 right-6 w-[280px] rounded-lg bg-black/35 p-3 backdrop-blur md:right-10 md:w-[300px]"
           initial={{ opacity: 0, y: 16 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, margin: "-100px" }}

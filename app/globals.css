@@ -171,6 +171,17 @@ html {
   scroll-behavior: smooth;
 }
 
+/* Home hero thumbnails panel responsive behavior per visual diff */
+.hero-thumbs-panel {
+  display: flex;
+}
+@media (max-width: 991px) {
+  .hero-thumbs-panel { display: none; }
+}
+@media (max-width: 640px) {
+  .hero-thumbs-panel { display: none; }
+}
+
 /* Utility classes to reference the new tokens */
 .bg-nex-dark {
   background-color: var(--color-nex-dark);
