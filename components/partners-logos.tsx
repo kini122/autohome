@@ -4,14 +4,14 @@ import { motion } from "framer-motion"
 import Image from "next/image"
 
 const partners = [
-  "Apple HomeKit",
-  "SmartThings",
-  "Google Home",
-  "IFTTT",
-  "Amazon Alexa",
-  "Matter",
-  "Zigbee 3.0",
-  "Home Assistant",
+  { name: "Apple HomeKit", file: "/logos/apple-homekit.svg" },
+  { name: "SmartThings", file: "/logos/smartthings.svg" },
+  { name: "Google Home", file: "/logos/google-home.svg" },
+  { name: "IFTTT", file: "/logos/ifttt.svg" },
+  { name: "Amazon Alexa", file: "/logos/amazon-alexa.svg" },
+  { name: "Matter", file: "/logos/matter.svg" },
+  { name: "Zigbee 3.0", file: "/logos/zigbee-3-0.svg" },
+  { name: "Home Assistant", file: "/logos/home-assistant.svg" },
 ]
 
 export default function PartnersLogos() {
@@ -29,7 +29,7 @@ export default function PartnersLogos() {
         </motion.h3>
 
         <div className="mt-10 grid grid-cols-2 items-center justify-items-center gap-6 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6">
-          {partners.map((name, idx) => (
+          {partners.map(({ name, file }, idx) => (
             <motion.div
               key={name}
               initial={{ opacity: 0, scale: 0.95 }}
@@ -40,9 +40,9 @@ export default function PartnersLogos() {
               aria-label={`${name} logo`}
             >
               <Image
-                src={`/.jpg?height=60&width=120&query=${encodeURIComponent(name + " logo")}`}
+                src={file}
                 alt={`${name} logo`}
-                width={120}
+                width={140}
                 height={60}
                 className="object-contain"
               />
