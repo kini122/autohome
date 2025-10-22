@@ -51,7 +51,7 @@ export default function WhyNexOreHome() {
     },
   ]
 
-  const [emblaRef, emblaApi] = useEmblaCarousel({ loop: true, align: "start" })
+  const [emblaRef, emblaApi] = useEmblaCarousel({ loop: true, align: "center", containScroll: "trimSnaps" })
   const [selected, setSelected] = useState(0)
 
   const onSelect = useCallback(() => {
