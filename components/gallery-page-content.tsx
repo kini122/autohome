@@ -122,7 +122,7 @@ const ALL_ITEMS: Item[] = [
     category: "Commercial",
   },
   {
-    src: "/images/gallery/featured-5.jpg",
+    src: "/images/gallery/12.jpg",
     alt: "Project 15 - Urban Core outdoor",
     title: "Curated Project 15",
     location: "Urban Core",
