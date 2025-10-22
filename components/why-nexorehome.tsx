@@ -176,10 +176,10 @@ export default function WhyNexOreHome() {
       </section>
 
       {/* Animated Timeline: Planning & Process (uses local Timeline component) */}
-      <section className="bg-[var(--background)] py-12 md:py-16">
-        <div className="mx-auto max-w-[1100px] px-6 md:px-10">
-          <h3 className="text-2xl font-bold text-[var(--foreground)] md:text-3xl">Our Planning & Implementation Process</h3>
-          <p className="mt-2 text-sm text-[#6b6b6b] max-w-prose">
+      <section className="bg-[#faf7f0] py-12 md:py-16">
+        <div className="max-w-[1100px] pr-10 ml-[190px]">
+          <h3 className="text-[46px] font-bold text-[var(--foreground)] leading-[48px]">Our Planning & Implementation Process</h3>
+          <p className="mt-2 text-[20px] leading-[20px] text-[#6b6b6b] max-w-[603px]">
             From initial consultation to ongoing support, we guide you through a thoughtful, step-by-step process
             to deliver a seamless smart home experience.
           </p>
@@ -196,8 +196,8 @@ export default function WhyNexOreHome() {
                       We assess your home, lifestyle, and goals to create a tailored automation plan.
                     </p>
                     <div className="grid grid-cols-2 gap-4">
-                      <img src="https://images.unsplash.com/photo-1505691723518-36a5cdc9f5a9?w=1200&q=60&auto=format&fit=crop" alt="site survey" className="rounded-lg object-cover h-28 w-full" />
-                      <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=1200&q=60&auto=format&fit=crop" alt="consultation" className="rounded-lg object-cover h-28 w-full" />
+                      <img src="https://cdn.builder.io/api/v1/image/assets%2F587546ad8c244b4d84afa236ebe7a32d%2F1a871e30e16048b688b775174ccf675b" alt="site survey" loading="lazy" className="rounded-lg object-cover h-28 w-full" />
+                      <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=1200&q=60&auto=format&fit=crop" alt="consultation" loading="lazy" className="rounded-lg object-cover h-28 w-full" />
                     </div>
                   </div>
                 ),
@@ -210,8 +210,8 @@ export default function WhyNexOreHome() {
                       Detailed system design, equipment selection, and integration planning for aesthetics and reliability.
                     </p>
                     <div className="grid grid-cols-2 gap-4">
-                      <img src="https://images.unsplash.com/photo-1582719478172-4d4a9b1b6f8d?w=1200&q=60&auto=format&fit=crop" alt="design" className="rounded-lg object-cover h-28 w-full" />
-                      <img src="https://images.unsplash.com/photo-1581093588401-0f0b6f0d3a60?w=1200&q=60&auto=format&fit=crop" alt="spec" className="rounded-lg object-cover h-28 w-full" />
+                      <img src="https://cdn.builder.io/api/v1/image/assets%2F587546ad8c244b4d84afa236ebe7a32d%2Ffc2deabe8aef434b9e7b8c1ef16921f0" alt="design" loading="lazy" className="rounded-lg object-cover h-28 w-full" />
+                      <img src="https://cdn.builder.io/api/v1/image/assets%2F587546ad8c244b4d84afa236ebe7a32d%2Fbc1ba1c233b44d9f943044f06d5abb4a" alt="spec" loading="lazy" className="rounded-lg object-cover h-28 w-full" />
                     </div>
                   </div>
                 ),
