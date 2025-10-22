@@ -33,7 +33,7 @@ export default function HomeHero() {
 
         {/* Right 2x2 thumbnails on bottom-right */}
         <motion.div
-          className="absolute bottom-8 right-6 w-[280px] rounded-lg bg-black/35 p-3 backdrop-blur md:right-10 md:w-[300px]"
+          className="hidden lg:flex absolute bottom-8 right-6 w-[280px] rounded-lg bg-black/35 p-3 backdrop-blur md:right-10 md:w-[300px]"
           initial={{ opacity: 0, y: 16 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true, margin: "-100px" }}
