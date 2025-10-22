@@ -1,5 +1,7 @@
 "use client"
 
+"use client"
+
 import { motion } from "framer-motion"
 import Image from "next/image"
 import { Award, Wifi, Gem, Sparkles, Headset, ArrowRight } from "lucide-react"
