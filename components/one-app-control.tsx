@@ -17,6 +17,10 @@ const leftFeatures = [
     title: "Smart Automation",
     desc: "Create custom scenes and schedules that automatically adjust your home to match your lifestyle",
   },
+  {
+    title: "Secure & Private",
+    desc: "Advanced encryption and local-first control ensure your home data stays private and under your ownership",
+  },
 ]
 
 const rightFeatures = [
