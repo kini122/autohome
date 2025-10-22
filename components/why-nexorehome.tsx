@@ -252,7 +252,7 @@ export default function WhyNexOreHome() {
                       We train homeowners and provide ongoing support and maintenance plans.
                     </p>
                     <div className="grid grid-cols-2 gap-4">
-                      <img src="https://images.unsplash.com/photo-1541976076758-7739c0c8d7e8?w=1200&q=60&auto=format&fit=crop" alt="handover" className="rounded-lg object-cover h-28 w-full" />
+                      <img src="https://cdn.builder.io/api/v1/image/assets%2F587546ad8c244b4d84afa236ebe7a32d%2Fbb2a754728f244cf829f938cf68c28f2" alt="handover" loading="lazy" className="rounded-lg object-cover h-28 w-full" />
                       <img src="https://images.unsplash.com/photo-1542744173-8e7e53415bb0?w=1200&q=60&auto=format&fit=crop" alt="support" className="rounded-lg object-cover h-28 w-full" />
                     </div>
                   </div>
