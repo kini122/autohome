@@ -129,7 +129,7 @@ const items: Item[] = [
     features: "Smart kitchen, Entertainment",
   },
   {
-    src: "/images/gallery/featured-5.jpg",
+    src: "/images/gallery/12.jpg",
     alt: "Project 15 - Urban Core outdoor spaces",
     category: "Outdoor Spaces",
     caption: "Project 15 — Curated",
