@@ -1,5 +1,6 @@
 "use client"
 
+"use client"
 import { useEffect, useState } from "react"
 import { motion } from "framer-motion"
 import { Lightbulb, ShieldCheck, Mic, Leaf } from "lucide-react"
