@@ -172,7 +172,7 @@ export default function WhyNexOreHome() {
         </div>
       </section>
 
-      {/* Animated Stepper: Planning & Process */}
+      {/* Animated Timeline: Planning & Process (uses local Timeline component) */}
       <section className="bg-[var(--background)] py-12 md:py-16">
         <div className="mx-auto max-w-[1100px] px-6 md:px-10">
           <h3 className="text-2xl font-bold text-[var(--foreground)] md:text-3xl">Our Planning & Implementation Process</h3>
@@ -180,48 +180,83 @@ export default function WhyNexOreHome() {
             From initial consultation to ongoing support, we guide you through a thoughtful, step-by-step process
             to deliver a seamless smart home experience.
           </p>
+        </div>
 
-          <div className="mt-8 flex flex-col gap-6">
-            {[
+        <div className="mt-8">
+          <Timeline
+            data={[
               {
-                title: "Consultation & Site Survey",
-                desc: "We assess your home, lifestyle, and goals to create a tailored automation plan.",
+                title: "1 Consultation & Site Survey",
+                content: (
+                  <div className="max-w-4xl">
+                    <p className="text-neutral-700 dark:text-neutral-300 text-sm md:text-base mb-4">
+                      We assess your home, lifestyle, and goals to create a tailored automation plan.
+                    </p>
+                    <div className="grid grid-cols-2 gap-4">
+                      <img src="https://images.unsplash.com/photo-1505691723518-36a5cdc9f5a9?w=1200&q=60&auto=format&fit=crop" alt="site survey" className="rounded-lg object-cover h-28 w-full" />
+                      <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=1200&q=60&auto=format&fit=crop" alt="consultation" className="rounded-lg object-cover h-28 w-full" />
+                    </div>
+                  </div>
+                ),
               },
               {
-                title: "Design & Specification",
-                desc: "Detailed system design, equipment selection, and integration planning for aesthetics and reliability.",
+                title: "2 Design & Specification",
+                content: (
+                  <div className="max-w-4xl">
+                    <p className="text-neutral-700 dark:text-neutral-300 text-sm md:text-base mb-4">
+                      Detailed system design, equipment selection, and integration planning for aesthetics and reliability.
+                    </p>
+                    <div className="grid grid-cols-2 gap-4">
+                      <img src="https://images.unsplash.com/photo-1582719478172-4d4a9b1b6f8d?w=1200&q=60&auto=format&fit=crop" alt="design" className="rounded-lg object-cover h-28 w-full" />
+                      <img src="https://images.unsplash.com/photo-1581093588401-0f0b6f0d3a60?w=1200&q=60&auto=format&fit=crop" alt="spec" className="rounded-lg object-cover h-28 w-full" />
+                    </div>
+                  </div>
+                ),
               },
               {
-                title: "Professional Installation",
-                desc: "Certified technicians install hardware with minimal disruption and attention to finish details.",
+                title: "3 Professional Installation",
+                content: (
+                  <div className="max-w-4xl">
+                    <p className="text-neutral-700 dark:text-neutral-300 text-sm md:text-base mb-4">
+                      Certified technicians install hardware with minimal disruption and attention to finish details.
+                    </p>
+                    <div className="grid grid-cols-2 gap-4">
+                      <img src="https://images.unsplash.com/photo-1542744173-8e7e53415bb0?w=1200&q=60&auto=format&fit=crop" alt="installation" className="rounded-lg object-cover h-28 w-full" />
+                      <img src="https://images.unsplash.com/photo-1518779578993-ec3579fee39f?w=1200&q=60&auto=format&fit=crop" alt="technician" className="rounded-lg object-cover h-28 w-full" />
+                    </div>
+                  </div>
+                ),
               },
               {
-                title: "Integration & Testing",
-                desc: "Systems are integrated, calibrated, and tested across devices to ensure flawless operation.",
+                title: "4 Integration & Testing",
+                content: (
+                  <div className="max-w-4xl">
+                    <p className="text-neutral-700 dark:text-neutral-300 text-sm md:text-base mb-4">
+                      Systems are integrated, calibrated, and tested across devices to ensure flawless operation.
+                    </p>
+                    <div className="grid grid-cols-2 gap-4">
+                      <img src="https://images.unsplash.com/photo-1537498425277-c283d32ef9db?w=1200&q=60&auto=format&fit=crop" alt="integration" className="rounded-lg object-cover h-28 w-full" />
+                      <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=1200&q=60&auto=format&fit=crop" alt="testing" className="rounded-lg object-cover h-28 w-full" />
+                    </div>
+                  </div>
+                ),
               },
               {
-                title: "Handover & Support",
-                desc: "We train homeowners and provide ongoing support and maintenance plans.",
+                title: "5 Handover & Support",
+                content: (
+                  <div className="max-w-4xl">
+                    <p className="text-neutral-700 dark:text-neutral-300 text-sm md:text-base mb-4">
+                      We train homeowners and provide ongoing support and maintenance plans.
+                    </p>
+                    <div className="grid grid-cols-2 gap-4">
+                      <img src="https://images.unsplash.com/photo-1541976076758-7739c0c8d7e8?w=1200&q=60&auto=format&fit=crop" alt="handover" className="rounded-lg object-cover h-28 w-full" />
+                      <img src="https://images.unsplash.com/photo-1542744173-8e7e53415bb0?w=1200&q=60&auto=format&fit=crop" alt="support" className="rounded-lg object-cover h-28 w-full" />
+                    </div>
+                  </div>
+                ),
               },
-            ].map((step, idx) => (
-              <motion.div
-                key={step.title}
-                initial={{ opacity: 0, x: -10 }}
-                whileInView={{ opacity: 1, x: 0 }}
-                viewport={{ once: true }}
-                transition={{ duration: 0.45, delay: idx * 0.08 }}
-                className="flex items-start gap-4"
-              >
-                <div className="flex h-10 w-10 items-center justify-center rounded-full bg-[var(--color-nex-olive)] text-white">
-                  {idx + 1}
-                </div>
-                <div>
-                  <h4 className="text-[18px] font-semibold text-[var(--foreground)]">{step.title}</h4>
-                  <p className="mt-1 text-sm text-[#6b6b6b]">{step.desc}</p>
-                </div>
-              </motion.div>
-            ))}
-          </div>
+            ]}
+          />
         </div>
       </section>
     </>
