@@ -3,6 +3,7 @@
 import { motion } from "framer-motion"
 import Image from "next/image"
 import { Award, Wifi, Gem, Sparkles, Headset, ArrowRight } from "lucide-react"
+import { useEffect, useState } from "react"
 
 const features = [
   {
@@ -31,6 +32,71 @@ const features = [
     icon: Headset,
   },
 ]
+
+function RightColumnSlideshow() {
+  const slides = [
+    {
+      src: "/images/home/villa-exterior.jpg",
+      caption: "Luxury Villa Automation - Complete smart home integration",
+    },
+    {
+      src: "/images/home/pool-scene.jpg",
+      caption: "Outdoor Entertainment - Smart lighting and audio systems",
+    },
+    {
+      src: "/images/home/house-exterior-night.jpg",
+      caption: "Whole Home Integration - Unified control ecosystem",
+    },
+  ]
+
+  const [index, setIndex] = useState(0)
+  const [paused, setPaused] = useState(false)
+
+  useEffect(() => {
+    if (paused) return
+    const id = window.setInterval(() => setIndex((i) => (i + 1) % slides.length), 6000)
+    return () => window.clearInterval(id)
+  }, [paused, slides.length])
+
+  return (
+    <div
+      className="relative overflow-hidden rounded-md min-h-[420px] md:min-h-[640px]"
+      onMouseEnter={() => setPaused(true)}
+      onMouseLeave={() => setPaused(false)}
+      aria-roledescription="carousel"
+    >
+      {slides.map((s, i) => (
+        <figure
+          key={s.caption}
+          className={`absolute inset-0 transition-opacity duration-700 ease-in-out ${
+            i === index ? "opacity-100" : "opacity-0"
+          }`}
+          role={i === index ? "group" : undefined}
+          aria-roledescription="slide"
+          aria-label={`${i + 1} of ${slides.length}`}
+        >
+          <div className="absolute inset-0">
+            <Image
+              src={s.src}
+              alt={s.caption}
+              fill
+              sizes="(min-width: 768px) 50vw, 100vw"
+              className="object-cover"
+              priority={i === 0}
+            />
+          </div>
+          <div className="absolute inset-0 bg-gradient-to-t from-black/60 to-black/20" aria-hidden="true" />
+          <figcaption className="absolute inset-x-0 bottom-0 p-3 text-sm text-[var(--color-nex-cream)] bg-black/35 backdrop-blur">
+            {s.caption}
+          </figcaption>
+        </figure>
+      ))}
+      <div className="sr-only" aria-live="polite">
+        Slide {index + 1} of {slides.length}
+      </div>
+    </div>
+  )
+}
 
 export default function WhyNexOreHome() {
   return (
