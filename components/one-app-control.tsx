@@ -2,7 +2,7 @@
 
 import { motion } from "framer-motion"
 import Image from "next/image"
-import { Mic, Globe, LineChart } from "lucide-react"
+import { Mic, Globe, LineChart, ShieldCheck } from "lucide-react"
 
 const leftFeatures = [
   {
